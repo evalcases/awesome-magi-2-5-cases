@@ -38,7 +38,7 @@ MAGI-2.5 side by side with other models. Each comparison also appears in the oth
 
 <table>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/five-video-models-multi-emotion-audition"><img src="assets/thumbs/five-video-models-multi-emotion-audition.jpg" width="200" alt="Five Video Models Perform a Multi-Emotion Audition"></a><br><a href="comparisons/five-video-models-multi-emotion-audition.md">Five Video Models Perform a Multi-Emotion Audition</a> · 👍 102</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/five-video-models-multi-emotion-audition"><img src="assets/thumbs/five-video-models-multi-emotion-audition.jpg" width="200" alt="Five Video Models Perform a Multi-Emotion Audition"></a><br><a href="comparisons/five-video-models-multi-emotion-audition.md">Five Video Models Perform a Multi-Emotion Audition</a> · 👍 179</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/white-cloaked-knight-crimson-monster-magi-kling"><img src="assets/thumbs/white-cloaked-knight-crimson-monster-magi-kling.jpg" width="200" alt="White-Cloaked Knight Faces a Crimson Monster"></a><br><a href="comparisons/white-cloaked-knight-crimson-monster-magi-kling.md">White-Cloaked Knight Faces a Crimson Monster</a> · 👍 103</td>
 </tr>
 </table>
