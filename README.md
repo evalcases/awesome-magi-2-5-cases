@@ -17,16 +17,17 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 - **[Full prompt included] Older Woman Waits for a Late Arrival at a Station** — MAGI-2.5 · image-portrait-fashion · [View & copy prompt](https://www.evalcases.com/cases/older-woman-waits-at-train-station)
 - **[Full prompt included] Mother Changes from Anger to Tears at a Station** — MAGI-2.5 · video-drama · [View & copy prompt](https://www.evalcases.com/cases/station-mother-scolds-daughter-over-bag)
 
-## Cases (5)
+## Cases (6)
 
 <table>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/older-woman-waits-at-train-station"><img src="assets/thumbs/older-woman-waits-at-train-station.jpg" width="200" alt="Older Woman Waits for a Late Arrival at a Station"></a><br><a href="cases/older-woman-waits-at-train-station.md">Older Woman Waits for a Late Arrival at a Station</a> · 👍 113<br><small>Full prompt included</small></td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/dragon-and-mouse-multilingual-film"><img src="assets/thumbs/dragon-and-mouse-multilingual-film.jpg" width="200" alt="Dragon and Mouse in a Multilingual Animated Film"></a><br><a href="cases/dragon-and-mouse-multilingual-film.md">Dragon and Mouse in a Multilingual Animated Film</a> · 👍 135</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/woman-sleeps-through-new-years-eve"><img src="assets/thumbs/woman-sleeps-through-new-years-eve.jpg" width="200" alt="Woman Sleeps Through New Year's Eve"></a><br><a href="cases/woman-sleeps-through-new-years-eve.md">Woman Sleeps Through New Year's Eve</a> · 👍 252</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/station-mother-scolds-daughter-over-bag"><img src="assets/thumbs/station-mother-scolds-daughter-over-bag.jpg" width="200" alt="Mother Changes from Anger to Tears at a Station"></a><br><a href="cases/station-mother-scolds-daughter-over-bag.md">Mother Changes from Anger to Tears at a Station</a> · 👍 78<br><small>Full prompt included</small></td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/shining-arise-wrestling-back-attack-two-versions"><img src="assets/thumbs/shining-arise-wrestling-back-attack-two-versions.jpg" width="200" alt="Wrestler Applies Arm and Back Holds in the Ring"></a><br><a href="cases/shining-arise-wrestling-back-attack-two-versions.md">Wrestler Applies Arm and Back Holds in the Ring</a> · 👍 120</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/shining-arise-wrestling-back-attack-two-versions"><img src="assets/thumbs/shining-arise-wrestling-back-attack-two-versions.jpg" width="200" alt="Wrestler Applies Arm and Back Holds in the Ring"></a><br><a href="cases/shining-arise-wrestling-back-attack-two-versions.md">Wrestler Applies Arm and Back Holds in the Ring</a> · 👍 120</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/four-idol-singers-purple-music-video"><img src="assets/thumbs/four-idol-singers-purple-music-video.jpg" width="200" alt="Four Idol Singers Perform in a Purple Music Video"></a><br><a href="cases/four-idol-singers-purple-music-video.md">Four Idol Singers Perform in a Purple Music Video</a> · 👍 76</td>
 </tr>
 </table>
