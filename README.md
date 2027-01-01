@@ -21,7 +21,7 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 
 <table>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/older-woman-waits-at-train-station"><img src="assets/thumbs/older-woman-waits-at-train-station.jpg" width="200" alt="Older Woman Waits for a Late Arrival at a Station"></a><br><a href="cases/older-woman-waits-at-train-station.md">Older Woman Waits for a Late Arrival at a Station</a> · 👍 113<br><small>Full prompt included</small></td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/older-woman-waits-at-train-station"><img src="assets/thumbs/older-woman-waits-at-train-station.jpg" width="200" alt="Older Woman Waits for a Late Arrival at a Station"></a><br><a href="cases/older-woman-waits-at-train-station.md">Older Woman Waits for a Late Arrival at a Station</a> · 👍 114<br><small>Full prompt included</small></td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/dragon-and-mouse-multilingual-film"><img src="assets/thumbs/dragon-and-mouse-multilingual-film.jpg" width="200" alt="Dragon and Mouse in a Multilingual Animated Film"></a><br><a href="cases/dragon-and-mouse-multilingual-film.md">Dragon and Mouse in a Multilingual Animated Film</a> · 👍 154</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/woman-sleeps-through-new-years-eve"><img src="assets/thumbs/woman-sleeps-through-new-years-eve.jpg" width="200" alt="Woman Sleeps Through New Year's Eve"></a><br><a href="cases/woman-sleeps-through-new-years-eve.md">Woman Sleeps Through New Year's Eve</a> · 👍 317</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/station-mother-scolds-daughter-over-bag"><img src="assets/thumbs/station-mother-scolds-daughter-over-bag.jpg" width="200" alt="Mother Changes from Anger to Tears at a Station"></a><br><a href="cases/station-mother-scolds-daughter-over-bag.md">Mother Changes from Anger to Tears at a Station</a> · 👍 114<br><small>Full prompt included</small></td>
@@ -38,7 +38,7 @@ MAGI-2.5 side by side with other models. Each comparison also appears in the oth
 
 <table>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/five-video-models-multi-emotion-audition"><img src="assets/thumbs/five-video-models-multi-emotion-audition.jpg" width="200" alt="Five Video Models Perform a Multi-Emotion Audition"></a><br><a href="comparisons/five-video-models-multi-emotion-audition.md">Five Video Models Perform a Multi-Emotion Audition</a> · 👍 179</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/five-video-models-multi-emotion-audition"><img src="assets/thumbs/five-video-models-multi-emotion-audition.jpg" width="200" alt="Five Video Models Perform a Multi-Emotion Audition"></a><br><a href="comparisons/five-video-models-multi-emotion-audition.md">Five Video Models Perform a Multi-Emotion Audition</a> · 👍 183</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/white-cloaked-knight-crimson-monster-magi-kling"><img src="assets/thumbs/white-cloaked-knight-crimson-monster-magi-kling.jpg" width="200" alt="White-Cloaked Knight Faces a Crimson Monster"></a><br><a href="comparisons/white-cloaked-knight-crimson-monster-magi-kling.md">White-Cloaked Knight Faces a Crimson Monster</a> · 👍 104</td>
 </tr>
 </table>
