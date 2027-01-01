@@ -9,7 +9,7 @@ A 65-second animated film featuring a dragon and a small mouse, made with preser
 | Model | [MAGI-2.5](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@itaydressler](https://x.com/itaydressler) |
-| Original post | 9.2k views · 135 likes · 1 reposts · 89 bookmarks · 18 replies (as of 2026-12-31) |
+| Original post | 12k views · 154 likes · 2 reposts · 117 bookmarks · 22 replies (as of 2027-01-01) |
 
 ## Output
 
