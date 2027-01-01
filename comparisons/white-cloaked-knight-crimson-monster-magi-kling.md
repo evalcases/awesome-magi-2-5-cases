@@ -9,7 +9,7 @@ Two video models animate the same starting frame of a white-cloaked knight facin
 | Models | [MAGI-2.5](../README.md) vs [Kling 4.5 Preview](https://github.com/evalcases/awesome-kling-4-5-preview-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Iancu_ai](https://x.com/Iancu_ai) |
-| Original post | 17k views · 103 likes · 6 reposts · 45 bookmarks · 18 replies (as of 2026-12-31) |
+| Original post | 17k views · 104 likes · 6 reposts · 46 bookmarks · 20 replies (as of 2027-01-01) |
 
 ## Side-by-side output
 
