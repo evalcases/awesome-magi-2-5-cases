@@ -28,7 +28,7 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/shining-arise-wrestling-back-attack-two-versions"><img src="assets/thumbs/shining-arise-wrestling-back-attack-two-versions.jpg" width="200" alt="Wrestler Applies Arm and Back Holds in the Ring"></a><br><a href="cases/shining-arise-wrestling-back-attack-two-versions.md">Wrestler Applies Arm and Back Holds in the Ring</a> · 👍 121</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/four-idol-singers-purple-music-video"><img src="assets/thumbs/four-idol-singers-purple-music-video.jpg" width="200" alt="Four Idol Singers Perform in a Purple Music Video"></a><br><a href="cases/four-idol-singers-purple-music-video.md">Four Idol Singers Perform in a Purple Music Video</a> · 👍 76</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/four-idol-singers-purple-music-video"><img src="assets/thumbs/four-idol-singers-purple-music-video.jpg" width="200" alt="Four Idol Singers Perform in a Purple Music Video"></a><br><a href="cases/four-idol-singers-purple-music-video.md">Four Idol Singers Perform in a Purple Music Video</a> · 👍 77</td>
 </tr>
 </table>
 

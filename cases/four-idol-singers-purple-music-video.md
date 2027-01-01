@@ -9,7 +9,7 @@ Two music video clips test how MAGI-2.5 renders a group of four idol singers aga
 | Model | [MAGI-2.5](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@poruru_ai](https://x.com/poruru_ai) |
-| Original post | 49k views · 76 likes · 11 reposts · 46 bookmarks · 1 replies (as of 2026-12-31) |
+| Original post | 50k views · 77 likes · 11 reposts · 47 bookmarks · 1 replies (as of 2027-01-01) |
 
 ## Output
 
