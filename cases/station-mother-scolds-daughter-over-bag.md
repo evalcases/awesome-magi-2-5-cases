@@ -9,7 +9,7 @@ An older woman at a station shouts at her daughter about a bag, then breaks down
 | Model | [MAGI-2.5](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@ai_artworkgen](https://x.com/ai_artworkgen) |
-| Original post | 5.4k views · 114 likes · 2 reposts · 92 bookmarks · 14 replies (as of 2027-01-01) |
+| Original post | 5.8k views · 123 likes · 3 reposts · 99 bookmarks · 14 replies (as of 2027-01-02) |
 
 ## Prompt
 
